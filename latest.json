@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "notes": "Auto-switch has its own page, each Claude can have its own browser, and updates are easier to follow.",
-  "pub_date": "2026-12-23T17:17:25.629Z",
+  "version": "0.7.1",
+  "notes": "The app is now called ManySeat. Your profiles, settings and shortcuts stay as they are.",
+  "pub_date": "2026-12-23T17:48:21.003Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVzRjVXNkTE1iSDdmRlZaTDlHRTRLNlE4SFdDUjZ4NnV6eTcrVitNUWZXSXJvc09EbHp3NFcwOFltQlVLcU1UbGZyY2NpUTJPSUt0azczMTRLRkFTT3ZqOHg3SlAvbHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ2MjQ1CWZpbGU6VHdpbnNlYXRfMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCnZ5c0N3TVVpK000TnpsYUZDWjJIdXFvS3FHU1J5V3JnRXMvUFBKaDZKUWpYS2s4SG42bzZEZGRuVmpxZFFyUURBa2pDcWtneHYzYTYrckZReTNMdUJRPT0K",
-      "url": "https://raw.githubusercontent.com/JellYouness/profile-switcher-updates/main/Twinseat_0.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVzRjVXNkTE1iSHk4U3BLVFR1dnBrUmlZcnU4bW4yc20zWVVEeW5scTl0WG15SzVSYis4VXk2K2hOb3JkSGEwS2xyQm1aQkJTRWUzZk05aE5PcDk3bU5aOXd1Yzh6VEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ4MTAwCWZpbGU6TWFueVNlYXRfMC43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xCjV6WWhMaTBHd1hHQjcvUlBUMEgveGZObXAySmlmUFNncFcvZXl1aWpyTnZsd25wQ2duYnFEMkgzdXVnOVpoSjlBYThmbWpDYm5FM0Fya0czYVBlTkNRPT0K",
+      "url": "https://raw.githubusercontent.com/JellYouness/profile-switcher-updates/main/ManySeat_0.7.1_x64-setup.exe"
     }
   }
 }
