@@ -1,0 +1,11 @@
+{
+  "version": "0.6.0",
+  "notes": "A dashboard, a page for each Claude, a sidebar, and updates from inside the app.",
+  "pub_date": "2026-12-23T15:59:28.438Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVzRjVXNkTE1iSDg0M2RGaWlNMGs3aE9lc2hFSWhrTG9rdmhib0N0VjlWK3NPc2phSzRsN3ZsNzRUaXdGV0xQOWZvdFJhMm51TDI1dW9RV2JPMEJCdlI0MDlKM3dOaEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQxNTY4CWZpbGU6VHdpbnNlYXRfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCnlHbWVkck55Q2UzTGlRT0NCT1RjZXBIZUdmeXZSQk5hM1RzM2ZuaFp3Q21XWTczclZuRVA3akxESHhiaXNqRnlBZ0pkSU4wNlNzNXpQVE9FT0E2eEJRPT0K",
+      "url": "https://raw.githubusercontent.com/JellYouness/profile-switcher-updates/main/Twinseat_0.6.0_x64-setup.exe"
+    }
+  }
+}
