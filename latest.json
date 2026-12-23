@@ -1,11 +1,11 @@
 {
-  "version": "0.6.0",
-  "notes": "A dashboard, a page for each Claude, a sidebar, and updates from inside the app.",
-  "pub_date": "2026-12-23T15:59:28.438Z",
+  "version": "0.6.1",
+  "notes": "Limits for people who only use the Claude app.",
+  "pub_date": "2026-12-23T16:32:02.640Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVzRjVXNkTE1iSDg0M2RGaWlNMGs3aE9lc2hFSWhrTG9rdmhib0N0VjlWK3NPc2phSzRsN3ZsNzRUaXdGV0xQOWZvdFJhMm51TDI1dW9RV2JPMEJCdlI0MDlKM3dOaEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQxNTY4CWZpbGU6VHdpbnNlYXRfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCnlHbWVkck55Q2UzTGlRT0NCT1RjZXBIZUdmeXZSQk5hM1RzM2ZuaFp3Q21XWTczclZuRVA3akxESHhiaXNqRnlBZ0pkSU4wNlNzNXpQVE9FT0E2eEJRPT0K",
-      "url": "https://raw.githubusercontent.com/JellYouness/profile-switcher-updates/main/Twinseat_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVzRjVXNkTE1iSHhkeFdxTXdWSC95Y1FDenFDZ05xUWRCaFZSa1BTRWpuY2ZYWlk0V3VST0cvbUpMc25MejdzRGFjM3pMdUw3ZHQ0cWgxbUpVZGF5RHdrV3RGaDdGK0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQzNTIyCWZpbGU6VHdpbnNlYXRfMC42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xCllnV1ZUTU9aNUdXR2JuL0N4dDhzTE9qQkdXdXM2VXZ0R1N4OTROdnNtUCtlWUFuQnBiWkVOQXQ2c2JnTUd6c0Y3Qjd0VE5NQWxkVnpmRjNvSVE0RkR3PT0K",
+      "url": "https://raw.githubusercontent.com/JellYouness/profile-switcher-updates/main/Twinseat_0.6.1_x64-setup.exe"
     }
   }
 }
